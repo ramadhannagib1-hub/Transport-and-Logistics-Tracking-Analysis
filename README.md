@@ -131,14 +131,5 @@ Run all cells from top to bottom. The notebook will raise a clear `FileNotFoundE
 
 Suggested CV/portfolio description:
 
-> Analysed a 6,880-record transportation tracking dataset using Python, pandas, NumPy, Matplotlib and Seaborn. Built delivery-status quality checks, on-time performance metrics, route and vehicle summaries, scenario-based transport cost estimates, spend-share concentration measures, and congestion/customer-rating analyses. Applied privacy-safe transformations and documented the assumptions and limitations of the cost model.
-
-When discussing this project in an interview:
-
-- Explain how you separated delayed, on-time, conflicting, and unknown statuses.
-- Be explicit that spend was modelled from assumed rates, not calculated from invoices.
-- Describe how you removed identifiers and pseudonymised entity labels before producing a public notebook.
-- Explain what additional data you would request from a procurement/logistics team to validate cost and supplier recommendations.
-
-Do not upload the original workbook to a public repository unless you have confirmed permission, licensing, and adequate anonymisation.
+> Analysed a 6,880-record transportation tracking dataset using Python, pandas, NumPy, Matplotlib and Seaborn. Built delivery-status quality checks, on-time performance metrics, route and vehicle summaries, scenario-based transport cost estimates, spend-share concentration measures, and congestion/customer-rating analyses. Applied privacy-safe transformations and documented the assumptions and limitations of the cost 
 
